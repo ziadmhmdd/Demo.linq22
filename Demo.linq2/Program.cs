@@ -2,7 +2,7 @@
 {
     internal class Program
     {
-        static void Main()
+        static void Main() 
         {
 
             //// LINQ: 40+ Extension Methods
